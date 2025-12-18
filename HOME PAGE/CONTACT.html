@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/footer/footer/style3.css" />
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f6f6f6;
+            color: #333;
+        }
+        nav {
+            background: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        nav .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #000;
+        }
+
+        
+        .contact-hero {
+            background: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .contact-hero h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .contact-hero p {
+            color:#666 ;
+        }
+
+        
+        .contact-content {
+            max-width: 1100px;
+            margin: 60px auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            padding: 0 20px;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.05);
+        }
+
+        .contact-form h2 {
+            margin-bottom: 20px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .contact-form textarea {
+            resize: none;
+            height: 120px;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 12px;
+            background: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background: #333;
+        }
+
+        #formMessage {
+            margin-top: 10px;
+            color: green;
+            font-size: 14px;
+        }
+        .contact-info {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.05);
+        }
+
+        .contact-info h2 {
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            margin-bottom: 12px;
+            color: #555;
+        }
+        .map {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+            border-radius: 8px;
+        }
+
+       
+    </style>
+</head>
+
+<body>
+<nav>
+    <div class="logo">Kiara</div>
+    <div>
+        <a href="home.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="blog.html">Blog</a>
+        <a href="CONTACT.html">Contact</a>
+    </div>
+</nav>
+<section class="contact-hero">
+    <h1>Contact Us</h1>
+    <p>We would love to hear from you</p>
+</section>
+<section class="contact-content">
+
+    <div class="contact-form">
+        <h2>Send Us a Message</h2>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button onclick="sendMessage()">Send Message</button>
+        <p id="formMessage"></p>
+    </div>
+
+    <div class="contact-info">
+        <h2>Contact Information</h2>
+        <p>📍 Cairo, Egypt</p>
+        <p>📞 +20 100 000 0000</p>
+        <p>📧 info@kiara.com</p>
+        <p>🕒 Mon - Fri : 9:00 AM - 6:00 PM</p>
+        <p>We usually respond within 24 hours.</p>
+    </div>
+
+</section>
+
+<div class="map">
+    <iframe 
+        src="https://maps.google.com/maps?q=cairo&t=&z=13&ie=UTF8&iwloc=&output=embed">
+    </iframe>
+</div>
+<div id="footer-placeholder"></div>
+
+   <script src="include.js"></script>
+<script>
+function sendMessage() {
+    const message = document.getElementById("formMessage");
+
+    message.innerText = " Your message has been sent successfully!";
+    message.style.color = "green";
+}
+</script>
+</body>
+
+
+
+
